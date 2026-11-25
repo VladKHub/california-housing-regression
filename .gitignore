@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 
 # Work folders
+*.csv
 
 # C extensions
 *.so
